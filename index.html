@@ -1,0 +1,46 @@
+const QUESTIONS = {
+  start: {
+    title: "Question 1: Did you miss me today? Answer carefully.",
+    desc: "",
+    a: { text: "No, you jerk", next: "END_HEARTBROKEN" },
+    b: { text: "Of course!", next: "q2" }
+  },
+
+  q2: {
+    title: "Question 2: Are you free to look at the dorms together tomorrow?",
+    desc: "",
+    a: { text: "No, I can't stand the buck teeth", next: "END_UNDERSTAND" },
+    b: { text: "Sure! What time?", next: "q3" }
+  },
+
+  q3: {
+    title: "Q3：我該幾點去健身房？",
+    desc: "",
+    a: { text: "德國時間中午 12 點", next: "END_CUTIE" },
+    b: { text: "德國時間下午 4 點", next: "END_CUTIE" }
+  },
+
+  // 結局頁 1：心碎哭哭
+  END_HEARTBROKEN: {
+    title: "💔 Heartbroken crying",
+    desc: "😭",
+    a: { text: "Restart", next: "start" },
+    b: { text: "End", next: "END" }
+  },
+
+  // 結局頁 2：我懂我懂
+  END_UNDERSTAND: {
+    title: "I understand, I understand",
+    desc: "…",
+    a: { text: "Restart", next: "start" },
+    b: { text: "End", next: "END" }
+  },
+
+  // 結局頁 3：明天見 cutie
+  END_CUTIE: {
+    title: "明天見 cutie",
+    desc: "✨",
+    a: { text: "Restart", next: "start" },
+    b: { text: "End", next: "END" }
+  }
+};
